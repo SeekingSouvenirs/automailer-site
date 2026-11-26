@@ -1,0 +1,205 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Automailer</title>
+  <meta name="description" content="A rule-based direct message automation tool." />
+  <meta name="theme-color" content="#0b1020" />
+  <style>
+    :root {
+      --bg: #ffffff;
+      --surface: #f8fafc;
+      --border: #e2e8f0;
+      --text: #0f172a;
+      --text-dim: #475569;
+      --accent: #4338ca;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0b1020;
+        --surface: #111830;
+        --border: #263056;
+        --text: #e6ecff;
+        --text-dim: #9aa3c7;
+        --accent: #a5b4fc;
+      }
+    }
+    * { box-sizing: border-box; }
+    html, body { margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.55;
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    main { max-width: 720px; margin: 0 auto; padding: 48px 24px 72px; }
+    h1 {
+      font-size: 1.8rem;
+      letter-spacing: -0.01em;
+      margin: 0 0 8px;
+    }
+    .lede {
+      color: var(--text-dim);
+      margin: 0 0 32px;
+      font-size: 1.02rem;
+    }
+    h2 {
+      font-size: 1.15rem;
+      margin: 32px 0 8px;
+      letter-spacing: -0.005em;
+    }
+    .updated {
+      color: var(--text-dim);
+      font-size: 0.85rem;
+      margin: 0 0 12px;
+    }
+    p, li { margin: 8px 0; color: var(--text-dim); }
+    p strong, li strong { color: var(--text); font-weight: 600; }
+    ul { padding-left: 20px; margin: 8px 0; }
+    hr {
+      border: 0;
+      border-top: 1px solid var(--border);
+      margin: 28px 0 0;
+    }
+    footer {
+      margin-top: 40px;
+      padding-top: 20px;
+      border-top: 1px solid var(--border);
+      color: var(--text-dim);
+      font-size: 0.82rem;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Automailer</h1>
+    <p class="lede">
+      A rule-based automation tool that sends replies to incoming direct messages
+      on connected accounts.
+    </p>
+
+    <hr>
+
+    <h2 id="privacy">Privacy Policy</h2>
+    <p class="updated">Last updated: November 26, 2026</p>
+
+    <p>
+      Automailer ("the Service", "we", "us") is a self-hosted tool. This policy
+      explains what data the Service processes, how it is stored, and how deletion
+      can be requested.
+    </p>
+
+    <p><strong>Data processed:</strong></p>
+    <ul>
+      <li>Message content sent to the connected account.</li>
+      <li>The platform-scoped user identifier and username of the connected account.</li>
+      <li>Timestamps and delivery status for messages received and replies sent.</li>
+    </ul>
+
+    <p><strong>Data not collected:</strong></p>
+    <ul>
+      <li>No data is collected from accounts that have not connected to the Service.</li>
+      <li>No data is sold, rented, or shared with advertisers or data brokers.</li>
+      <li>Message content is not used to train machine learning models.</li>
+    </ul>
+
+    <p>
+      <strong>Storage:</strong> the Service is self-hosted. Processed data is stored
+      locally on the device operated by the administrator, in a local database file.
+      No message data is transmitted to any remote server operated by the Service.
+    </p>
+
+    <p>
+      <strong>Retention:</strong> records are retained on the operator's device until
+      deletion is requested or the local database is cleared.
+    </p>
+
+    <p>
+      <strong>Third parties:</strong> the Service uses the official platform APIs to
+      receive and send messages. The platform's handling of that data is governed by
+      its own privacy policy.
+    </p>
+
+    <p>
+      <strong>Your rights:</strong> access granted to the Service can be revoked at
+      any time from the connected account's platform settings. Revoking access stops
+      the Service from reading or sending further messages on that account.
+    </p>
+
+    <hr>
+
+    <h2 id="terms">Terms of Service</h2>
+    <p class="updated">Last updated: November 26, 2026</p>
+
+    <p>
+      <strong>Service description:</strong> Automailer is a self-hosted automation
+      tool that sends rule-based replies to direct messages received by a connected
+      account on a supported platform.
+    </p>
+
+    <p>
+      <strong>Eligibility:</strong> users must have the right to operate the account
+      they connect, and must comply with the host platform's policies at all times.
+    </p>
+
+    <p><strong>Acceptable use:</strong> users agree not to use the Service to:</p>
+    <ul>
+      <li>Send unsolicited, deceptive, or harassing messages.</li>
+      <li>Impersonate another person or entity.</li>
+      <li>Violate the host platform's terms, community guidelines, or messaging policies.</li>
+      <li>Circumvent rate limits, messaging windows, or other platform safeguards.</li>
+    </ul>
+
+    <p>
+      <strong>No warranty:</strong> the Service is provided "as is", without warranty
+      of any kind. No guarantee is made regarding uptime, message delivery, or
+      compliance with any third-party platform policy.
+    </p>
+
+    <p>
+      <strong>Limitation of liability:</strong> to the maximum extent permitted by law,
+      the Service shall not be liable for any indirect, incidental, or consequential
+      damages arising from its use, including suspension of the connected account by
+      the host platform.
+    </p>
+
+    <p>
+      <strong>Termination:</strong> users may stop using the Service at any time by
+      revoking its access in the connected account's platform settings. The Service
+      may be discontinued at any time.
+    </p>
+
+    <hr>
+
+    <h2 id="deletion">Data Deletion</h2>
+    <p>
+      To request deletion of data associated with a connected account, send a request
+      to the Service's listed contact from the address associated with that account,
+      including the account's username. Receipt will be confirmed within 7 days and
+      deletion completed within 30 days.
+    </p>
+    <p>
+      To stop future processing immediately, revoke the Service's access in the
+      connected account's platform settings. Once revoked, no new messages are
+      received by the Service.
+    </p>
+
+    <hr>
+
+    <h2 id="contact">Contact</h2>
+    <p>
+      For questions, bug reports, or policy inquiries, use the contact address
+      provided to the host platform during account connection.
+    </p>
+
+    <footer>
+      <p>&copy; 2026 Automailer. All rights reserved.</p>
+      <p>Automailer is an independent tool and is not affiliated with, endorsed by, or sponsored by any platform referenced in its documentation.</p>
+    </footer>
+  </main>
+</body>
+</html>
